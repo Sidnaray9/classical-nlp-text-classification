@@ -1,0 +1,20 @@
+{
+  "note": "Saved outputs of the original notebooks. 33,540 English tweets labelled positive / negative (not redistributable). First 80% train (26,832), last 20% test (6,708). All development used 10-fold CV on train only (shuffled, seed 42); mean ± population s.d. across folds, computed from the printed per-fold scores. Test evaluated once.",
+  "cv_weighted_f1": {
+    "whitespace tokens, binary, LinearSVC": [0.8337, 0.0050],
+    "minimal: lowercase, URL and @user placeholders": [0.8415, 0.0028],
+    "+ word bigrams": [0.8538, 0.0037],
+    "+ character 3 to 5-grams": [0.8592, 0.0048],
+    "+ negation scope (3 tokens)": [0.8640, 0.0042],
+    "+ squeeze repeated letters": [0.8640, 0.0041],
+    "+ hashtag segmentation": [0.8652, 0.0035],
+    "+ emoji polarity tokens": [0.8654, 0.0028],
+    "+ balanced class weights": [0.8655, 0.0028],
+    "+ sublinear TF-IDF": [0.8798, 0.0025],
+    "+ C = 0.9": [0.8801, 0.0027]
+  },
+  "test_single_run": {"weighted_f1": 0.8797, "accuracy": 0.8795, "weighted_precision": 0.8798, "macro_f1": 0.8673,
+                      "negative": {"precision": 0.8235, "recall": 0.8305, "f1": 0.8270, "support": 2325},
+                      "positive": {"precision": 0.9097, "recall": 0.9055, "f1": 0.9076, "support": 4383}},
+  "baseline_validation_fold_error_analysis": {"negative_f1": 0.7552, "positive_f1": 0.8797}
+}

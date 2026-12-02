@@ -1,0 +1,28 @@
+{
+  "note": "Saved outputs of the original notebook run (deterministic, no randomness). Data: 16 characters from TV drama scripts, not redistributable. Train: first 300 lines per character (52,079 words). Validation: up to 50 lines per character (7,850 words). Test: up to 50 lines per character (8,939 words).",
+  "validation_grid": [
+    {"preprocess": "v2_stopwords", "bigrams": false, "weighting": "tfidf", "mean_rank": 1.3125, "accuracy": 0.8125},
+    {"preprocess": "v4_keep_pronouns", "bigrams": false, "weighting": "tfidf", "mean_rank": 1.375, "accuracy": 0.8125},
+    {"preprocess": "v2_stopwords", "bigrams": true, "weighting": "tfidf", "mean_rank": 1.375, "accuracy": 0.75},
+    {"preprocess": "v3_lemmatise", "bigrams": false, "weighting": "tfidf", "mean_rank": 1.4375, "accuracy": 0.8125},
+    {"preprocess": "v1_clean", "bigrams": false, "weighting": "tfidf", "mean_rank": 1.5, "accuracy": 0.75},
+    {"preprocess": "v3_lemmatise", "bigrams": true, "weighting": "tfidf", "mean_rank": 1.5625, "accuracy": 0.75},
+    {"preprocess": "v4_keep_pronouns", "bigrams": true, "weighting": "tfidf", "mean_rank": 1.5625, "accuracy": 0.6875},
+    {"preprocess": "v2_stopwords", "bigrams": false, "weighting": "counts", "mean_rank": 1.5625, "accuracy": 0.625},
+    {"preprocess": "v3_lemmatise", "bigrams": false, "weighting": "counts", "mean_rank": 1.6875, "accuracy": 0.6875},
+    {"preprocess": "v2_stopwords", "bigrams": true, "weighting": "counts", "mean_rank": 1.75, "accuracy": 0.6875},
+    {"preprocess": "v1_clean", "bigrams": true, "weighting": "tfidf", "mean_rank": 1.9375, "accuracy": 0.625},
+    {"preprocess": "v3_lemmatise", "bigrams": true, "weighting": "counts", "mean_rank": 1.9375, "accuracy": 0.5625},
+    {"preprocess": "v4_keep_pronouns", "bigrams": true, "weighting": "counts", "mean_rank": 3.875, "accuracy": 0.4375},
+    {"preprocess": "v4_keep_pronouns", "bigrams": false, "weighting": "counts", "mean_rank": 4.0625, "accuracy": 0.4375},
+    {"preprocess": "v1_clean", "bigrams": true, "weighting": "counts", "mean_rank": 4.3125, "accuracy": 0.3125},
+    {"preprocess": "v1_clean", "bigrams": false, "weighting": "counts", "mean_rank": 4.375, "accuracy": 0.25}
+  ],
+  "validation_v0_whitespace_unigram_bigram_tfidf": {"mean_rank": 2.5, "accuracy": 0.5},
+  "test_single_run": {
+    "config_actually_run": "v2_stopwords + unigrams + bigrams + sublinear tf-idf (the shared matrix builder always added bigrams)",
+    "mean_rank": 1.4375, "accuracy": 0.875, "correct": 14, "n": 16, "mean_true_similarity": 0.1695
+  },
+  "validation_errors_best_config": {"JACK": "RONNIE", "OTHER": "RONNIE", "SHIRLEY": "STACEY"},
+  "chance": {"mean_rank": 8.5, "accuracy": 0.0625}
+}
